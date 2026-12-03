@@ -1,14 +1,9 @@
-\#Python Calculator
+##Python Calculator
 
-
-
-\##About
-
+#About
 A simple command-line calculator built using Python.
 
-
-
-\##Features
+#Features
 -Addition
 -Subtraction
 -Multiplication
@@ -18,21 +13,15 @@ A simple command-line calculator built using Python.
 -Error handling
 -Continuous calculations
 
-
-
-\##Language
+#Language
 Python 3
 
-
-
-\##How to run:
-1)Clone this repository.
-2)Open the project folder.
-3)Run the following command:
+#How to run:
+1.Clone this repository.
+2.Open the project folder.
+3.Run the following command:
 python calculator.py
 
-
-
-\##Author
+#Author
 First year Computer Science Student
 
